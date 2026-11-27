@@ -1,0 +1,8 @@
+{
+  "name": "abhishek-anand-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "rm -rf dist && mkdir -p dist && cp index.html styles.css script.js manus-routes.json dist/"
+  }
+}
