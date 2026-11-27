@@ -5,7 +5,5 @@
 @media(max-width:800px){.experience-frame{grid-template-columns:1fr;gap:24px}.career-index{position:static;display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:18px;padding-top:0}.index-count{margin-top:0;font-size:34px}.index-track{width:auto;margin-top:0}.career-index p{display:none}.career-rail{height:620px;padding-right:10px}.career-card{padding:28px 20px 32px}.career-card.featured{padding-top:38px}.career-card-body{padding-left:23px}.career-card h3{font-size:22px}.career-card .role-tag{margin-left:0;flex-basis:100%}.career-card.featured:after{right:20px;top:14px}}
 @media(max-width:480px){.career-rail{height:590px}.career-card{padding-left:14px;padding-right:14px}.career-card-body{padding-left:17px}.career-card-top{gap:9px}.career-card h3,.career-card:not(.featured) h3{font-size:20px}.career-card li{font-size:12px}.career-card.featured:after{font-size:7px;right:14px}.career-index{grid-template-columns:auto auto 1fr;gap:12px}.index-count{font-size:29px}.index-track{min-width:60px}}
 
-/* Progressive enhancement: content is visible unless JavaScript explicitly opts into reveal animations. */
-.reveal{opacity:1;transform:none}
-.js-enabled .reveal{opacity:0;transform:translateY(16px)}
-.js-enabled .reveal.visible{opacity:1;transform:none}
+/* Progressive enhancement: content remains visible even if JavaScript is delayed or unavailable. */
+.reveal,.js-enabled .reveal,.js-enabled .reveal.visible{opacity:1;transform:none}
